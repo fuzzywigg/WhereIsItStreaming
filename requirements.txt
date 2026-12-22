@@ -1,5 +1,5 @@
-Babel==2.6.0
-certifi==2018.11.29
+Babel==2.9.1
+certifi==2026.10.18
 chardet==3.0.4
 Click==7.0
 defusedxml==0.5.0
